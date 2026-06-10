@@ -1,0 +1,30 @@
+{
+  "appearance": {
+    "skin": "orange",
+    "scale": 1.0,
+    "opacity": 1.0,
+    "animationSpeed": 1.0,
+    "accessories": { "hat": false, "glasses": false, "bow": false, "cape": false },
+    "theme": "light"
+  },
+  "behavior": {
+    "followCursor": true,
+    "randomActions": true,
+    "sleepMode": true,
+    "multiMonitorTravel": true
+  },
+  "sound": {
+    "enabled": true,
+    "volume": 0.7,
+    "mute": false
+  },
+  "startup": {
+    "launchOnStartup": false,
+    "startMinimized": false
+  },
+  "pomodoro": {
+    "workMinutes": 25,
+    "breakMinutes": 5,
+    "enabled": false
+  }
+}
